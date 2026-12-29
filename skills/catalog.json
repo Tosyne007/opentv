@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "namespace": "opentv-skills",
-  "catalogVersion": "a051205bc99ff0ea",
-  "generatedAt": "2026-12-29T20:36:38.484Z",
+  "catalogVersion": "d2f16ea67910851d",
+  "generatedAt": "2026-12-29T21:01:38.710Z",
   "hostedBaseUrl": "https://releases.open-design.ai/open-tv/skills",
   "categories": [
     {
@@ -2021,10 +2021,10 @@
         "Read a YouTube audience retention export"
       ],
       "requiredInputsZh": [
-        "成片的分镜时长与字幕文件（final.srt）"
+        "成片的分镜时长与字幕文件（与成片同名的 .srt）"
       ],
       "requiredInputsEn": [
-        "Shot durations and the subtitle file (final.srt) of the finished film"
+        "Shot durations and the subtitle file (.srt) of the finished film"
       ],
       "expectedDeliverablesZh": [
         "三个备选标题及理由、封面文字、含章节的简介、标签、Shorts 起止时间，以及逐项检查结果"
@@ -2062,10 +2062,10 @@
       "files": [
         {
           "path": "SKILL.md",
-          "bytes": 4292,
-          "sha256": "7783649a796d47333aabcd152d0677dc49a2609d54f8e886f56986f27cae651b",
+          "bytes": 4925,
+          "sha256": "ea5ec59c8ec4edffd6cb890e41ff603c29017c14276e574756fd8ed0e923c069",
           "mediaType": "text/markdown; charset=utf-8",
-          "objectKey": "objects/7783649a796d47333aabcd152d0677dc49a2609d54f8e886f56986f27cae651b"
+          "objectKey": "objects/ea5ec59c8ec4edffd6cb890e41ff603c29017c14276e574756fd8ed0e923c069"
         },
         {
           "path": "assets/cover.webp",
@@ -2083,10 +2083,10 @@
         },
         {
           "path": "references/retention.md",
-          "bytes": 983,
-          "sha256": "725b46ba87335f44679083ebccf65eaea39f2a03c66285cb0825c833ef6e7cb2",
+          "bytes": 1156,
+          "sha256": "f3c60ea56bdb4dfec3e8be321478ade022a7882189d298b03e5d7e08a17ed734",
           "mediaType": "text/markdown; charset=utf-8",
-          "objectKey": "objects/725b46ba87335f44679083ebccf65eaea39f2a03c66285cb0825c833ef6e7cb2"
+          "objectKey": "objects/f3c60ea56bdb4dfec3e8be321478ade022a7882189d298b03e5d7e08a17ed734"
         },
         {
           "path": "references/shorts.md",

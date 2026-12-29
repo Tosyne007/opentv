@@ -9,8 +9,8 @@ Work in text only (`plan-only`, no generation cost). Never start image, video or
 
 ## Read first
 
-- The project name and description, the shot list with durations, and the subtitle file (`final.srt`).
-- `opentv_get_canvas` and `opentv_get_node` can supply these. They only read.
+- The project name and description, the shot list with durations, and the subtitles: the `.srt` beside the exported film, with the same base name (for example `final.srt`).
+- `opentv_get_canvas` and `opentv_get_node` can supply these. They only read. If they cannot reach the subtitles, ask the user to attach the `.srt`.
 - If there are no subtitles, take times from the shot durations and say so.
 
 ## Title
@@ -37,15 +37,15 @@ Four words or fewer, and not a repeat of the title. The title and the picture sh
 
 ## Chapters
 
-Leave them out of a film under three minutes. Otherwise follow [YouTube's rules](https://support.google.com/youtube/answer/9884579): the first is `00:00`, there are at least three in order, and each lasts at least 10 seconds. Take each time from the subtitles or shot list. If a time is not known, leave that chapter out. A chapter name must not give away the ending.
+Leave them out of a Short. Working value: they rarely help a wide film under three minutes. When you use them, follow [YouTube's rules](https://support.google.com/youtube/answer/9884579): the first is `00:00`, there are at least three in order, and each lasts at least 10 seconds. Take each time from the subtitles or shot list. If a time is not known, leave that chapter out. A chapter name must not give away the ending.
 
 ## Shorts
 
-If the film should also become Shorts, read [references/shorts.md](references/shorts.md).
+Pick at most three parts, 20 to 55 seconds each as a working value. Start on a line or picture that makes sense to someone who has seen nothing else, and end on a scene boundary. Never cut inside a spoken line. If nothing stands alone, say so. More detail: [references/shorts.md](references/shorts.md).
 
 ## After release
 
-If the user has an audience retention export, read [references/retention.md](references/retention.md).
+From an audience retention export, name up to five of the steepest falls in percentage points, each with its time and the line spoken there, then one change for next time. The curve includes skips and repeat viewing, so a fall is not a count of people who left. More detail: [references/retention.md](references/retention.md).
 
 ## Stop and say so when
 
